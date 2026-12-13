@@ -19,8 +19,8 @@ The datasets are stored locally in the `Data` directory:
 
 - `Data/pima-indians-diabetes.csv`
 - `Data/diabetes_binary_5050split_health_indicators_BRFSS2015.csv`
-Paper: 
-https://iopscience.iop.org/article/10.1088/1742-6596/1734/1/012026/pdf
+  
+Paper: https://iopscience.iop.org/article/10.1088/1742-6596/1734/1/012026/pdf
 
 Dataset of paper: https://www.kaggle.com/datasets/kumargh/pimaindiansdiabetescsv
 
