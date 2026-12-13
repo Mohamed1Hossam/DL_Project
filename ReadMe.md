@@ -58,9 +58,3 @@ Frimpong, E. A., Oluwasanmi, A., Baagyere, E. Y., & Zhiguang, Q. (2021).
 Journal of Physics: Conference Series, 1734, 012026.
 
 [Read the Research Paper](https://doi.org/10.1088/1742-6596/1734/1/012026)
-
-## Project Goal
-
-The project demonstrates how Deep Learning can be applied to healthcare-related classification problems, while exploring model optimization, performance evaluation, and generalization on different datasets.
-
-**Note:** This project is developed for academic and educational purposes and is not intended to replace professional medical diagnosis.
